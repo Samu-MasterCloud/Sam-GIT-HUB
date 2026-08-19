@@ -1,11 +1,12 @@
 # Nombre del proyecto
 
-Descripcion breve del proyecto y del problema que resuelve.
+Descripcion breve del proyecto. Este proyecto esta dado por un grupo de personas aficionadas por la programacion y desean conocer mas sobre todo este mundillo.
 
 ## Requisitos
 
 - [Node.js](https://nodejs.org/) 18 o superior
 - npm 9 o superior
+
 
 ## Instalacion
 
