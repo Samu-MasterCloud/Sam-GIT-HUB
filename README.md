@@ -4,9 +4,9 @@ Descripcion breve del proyecto. Este proyecto esta dado por un grupo de personas
 
 ## Requisitos
 
--Requisito A
--Requisito B
--Requisito C
+- Requisito 1
+- Requisito 2
+- Requisito 3
 
 - [Node.js](https://nodejs.org/) 18 o superior
 - npm 9 o superior
