@@ -63,6 +63,8 @@ npm start
 
 ## Estructura del proyecto
 
+LICENCIA MIT. LA MEJOR DE LEJOS.
+
 ```text
 .
 ├── src/                 # Codigo fuente
