@@ -72,8 +72,9 @@ npm start
 │   └── index.js         # Punto de entrada
 ├── tests/               # Pruebas automatizadas
 ├── .env.example         # Variables de entorno de ejemplo
-├── package.json         # Dependencias y scripts
+├── package-lock.json         # Dependencias y scripts
 └── README.md
+└── .tsconfig
 ```
 
 Adapta esta estructura a la organizacion real del proyecto.
